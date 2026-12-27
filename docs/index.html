@@ -217,9 +217,9 @@
     <div class="wrap">
       <div class="metrics glass">
         <div class="metric"><div class="n">1.6<span>M</span></div><div class="k">as-reported facts</div></div>
-        <div class="metric"><div class="n">6,224</div><div class="k">companies</div></div>
+        <div class="metric"><div class="n">6,310</div><div class="k">companies</div></div>
         <div class="metric"><div class="n">~75</div><div class="k">countries tracked</div></div>
-        <div class="metric"><div class="n">4,912</div><div class="k">sheets reconciled</div></div>
+        <div class="metric"><div class="n">5,691</div><div class="k">sheets reconciled</div></div>
       </div>
 
       <div class="sec-head">
@@ -234,12 +234,12 @@
             <span class="tag live">live</span>
             <span class="tag">SEC bulk data</span>
           </div>
-          <p>Every US public company's balance sheet drawn at <b>true proportion</b>, so a bank, a retailer and a software company produce visibly different shapes. Three views per company: what it owns and who has a claim on it, where each dollar of revenue goes, and how its annual sales compare to national GDP. The hard part was selection: SEC reports the same figure many times per filing, split by segment, geography and legal entity. JPMorgan files total assets <b>23 separate times</b> and exactly one row is the consolidated company. Every filing is reconciled against <code>assets = liabilities + equity</code> before it is stored.</p>
+          <p>US public company balance sheets drawn at <b>true proportion</b>, so a bank, a retailer and a software company produce visibly different shapes. Three views per company: what it owns and who has a claim on it, where each dollar of revenue goes, and how its annual sales compare to national GDP. The hard part is selection: a filing repeats the same tag for segments and regions, and only the context tells them apart. Each filing that reports the lines needed is checked against <code>assets = liabilities + equity</code>. Figures as of 27 December 2026.</p>
           <div class="figs">
-            <div class="fig"><div class="v">6,224</div><div class="l">companies covered</div></div>
-            <div class="fig"><div class="v">4,912</div><div class="l">reconcile directly</div></div>
-            <div class="fig"><div class="v">215</div><div class="l">flagged with a reason</div></div>
-            <div class="fig"><div class="v">0</div><div class="l">hidden</div></div>
+            <div class="fig"><div class="v">6,310</div><div class="l">companies covered</div></div>
+            <div class="fig"><div class="v">5,691</div><div class="l">of 5,900 testable reconcile</div></div>
+            <div class="fig"><div class="v">209</div><div class="l">flagged with a reason</div></div>
+            
           </div>
           <div class="chips"><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">SQLAlchemy</span><span class="chip">Railway</span></div>
         </article>
@@ -250,7 +250,7 @@
             <span class="tag live">live</span>
             <span class="tag">geopolitical risk</span>
           </div>
-          <p>Continuously ingests public data across ~75 countries, fuses it into a typed <code>Country</code> ontology, runs a <b>contagion model</b> over the resulting graph, and exposes it through a dashboard with a natural-language analyst chat. Outputs a composite <b>0–100 risk score</b> per country plus cross-border spillover alerts modelled on financial correlation, trade openness and regional adjacency. Free, no-paywall connectors only.</p>
+          <p>Continuously ingests public data across 50+ countries, fuses it into a typed <code>Country</code> ontology, runs a <b>contagion model</b> over the resulting graph, and exposes it through a dashboard with a natural-language analyst chat. Outputs a composite <b>0–100 risk score</b> per country plus cross-border spillover alerts modelled on financial correlation, trade openness and regional adjacency. Free, no-paywall connectors only.</p>
           <div class="figs">
             <div class="fig"><div class="v">~75</div><div class="l">countries</div></div>
             <div class="fig"><div class="v">11</div><div class="l">news sources</div></div>
